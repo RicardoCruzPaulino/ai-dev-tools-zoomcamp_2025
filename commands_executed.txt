@@ -1,0 +1,19 @@
+Git commands executed (summary):
+
+- git reset HEAD -- mcp-training/mcp-ai-dev-workflow
+- git status --porcelain=2 --branch
+- git diff --staged --name-only
+- git add search.py commands_executed.txt .gitignore .vscode/mcp.json
+- git commit -m "Add search.py and commands_executed.txt; ignore fastmcp-main.zip"
+- git push origin main
+
+Current git status:
+
+# branch.oid c517bb321ae01a3c7d52d9902f365cda4b22572b
+# branch.head main
+# branch.upstream origin/main
+# branch.ab +0 -0
+? .gitignore
+? commands_executed.txt
+? mcp-training/
+? search.py
